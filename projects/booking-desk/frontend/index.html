@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Booking Desk | Agenda tu sesión</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header class="top"><div class="wrap navbar"><a class="brand" href="/"><span class="logo" aria-hidden="true">B</span><div>booking<span>desk.</span><small>AGENDA DIGITAL</small></div></a><span class="pill">● DEMO INTERACTIVA</span></div></header>
+<main class="wrap">
+<section class="hero"><div><span class="eyebrow">TU TIEMPO, BIEN ORGANIZADO</span><h1>Reserva tu próxima<br><em>sesión.</em></h1><p>Selecciona un servicio, encuentra un horario disponible y confirma tu cita en segundos.</p></div><div class="hero-note"><span>01 / 03</span><strong>Una agenda.<br>Todo más simple.</strong><p>Datos ficticios para explorar esta aplicación de portafolio.</p></div></section>
+<section class="layout">
+<div class="card booking"><div class="card-header"><div class="step">01</div><div><h2>Selecciona un servicio</h2><p>Escoge la sesión que necesitas.</p></div></div><div id="services" class="services" aria-label="Servicios"></div>
+<div class="divider"></div><div class="card-header"><div class="step">02</div><div><h2>Elige fecha y hora</h2><p>Horarios en Lima · UTC−5</p></div></div>
+<label class="date-label" for="date">Fecha de la cita</label><input type="date" id="date"><div class="time-head"><span>Horarios disponibles</span><small id="availability"></small></div><div id="slots" class="slots" aria-label="Horarios"></div>
+<div class="divider"></div><div class="card-header"><div class="step">03</div><div><h2>Confirma tu reserva</h2><p>Usa un nombre ficticio para la demostración.</p></div></div>
+<form id="book-form"><label for="customer">Nombre de ejemplo</label><input id="customer" placeholder="Ej. Alex Demo" required minlength="2" maxlength="80" autocomplete="off"><button id="submit" class="primary" type="submit">Confirmar reserva <span>→</span></button></form>
+<div id="notice" role="status" aria-live="polite"></div>
+</div>
+<aside>
+<div class="summary card"><span class="eyebrow">TU RESUMEN</span><h2>Detalles de la cita</h2><div id="summary"></div><p class="footnote">No se realizan cobros ni se envían notificaciones. Esta es una demostración local.</p></div>
+<div class="card tips"><span class="feature-icon">✓</span><h3>Sin cruces de horario</h3><p>La disponibilidad se verifica nuevamente al confirmar. Cada horario admite una sola reserva activa.</p></div>
+</aside>
+</section>
+<section class="card agenda"><div class="agenda-title"><div><span class="eyebrow">PANEL DE DEMOSTRACIÓN</span><h2>Reservas registradas</h2><p>Visualiza las citas de ejemplo y cancela una reserva para liberar su horario.</p></div><span class="count" id="count">0 activas</span></div><div class="table-scroll"><table><thead><tr><th>Cliente</th><th>Servicio</th><th>Horario</th><th>Estado</th><th>Acción</th></tr></thead><tbody id="bookings"></tbody></table></div></section>
+</main><footer class="wrap footer">Booking Desk · Prototipo full stack con datos simulados <span>Construido con asistencia de IA</span></footer>
+<script type="module" src="/app.js"></script></body></html>
