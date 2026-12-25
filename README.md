@@ -10,6 +10,8 @@ Las aplicaciones se incorporarán al directorio `projects/`. Cada una tendrá su
 | --- | --- | --- | --- |
 | [InventoryFlow](projects/inventory-flow/) | Control de stock, movimientos auditables y alertas | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 | [Booking Desk](projects/booking-desk/) | Agenda de reservas con prevención de conflictos | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Payment Reconcile](projects/payment-reconcile/) | Conciliación de transacciones CSV y revisión auditable de diferencias | Python 3.12 · SQLite · HTML/CSS/JS | Demo funcional, 4 pruebas |
+| [Sales Pipeline](projects/sales-pipeline/) | CRM de prospectos, etapas e historial comercial | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 
 ## Alcance
 
