@@ -1,0 +1,6 @@
+data/
+*.sqlite*
+node_modules/
+.env
+coverage/
+__pycache__/

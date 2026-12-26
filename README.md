@@ -12,15 +12,19 @@ Las aplicaciones se incorporarán al directorio `projects/`. Cada una tendrá su
 | [Agenda de reservas](projects/booking-desk/) | Agenda de reservas con prevención de conflictos | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 | [Conciliación de pagos](projects/payment-reconcile/) | Conciliación de transacciones CSV y revisión auditable de diferencias | Python 3.12 · SQLite · HTML/CSS/JS | Demo funcional, 4 pruebas |
 | [Gestión comercial (CRM)](projects/sales-pipeline/) | CRM de prospectos, etapas e historial comercial | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Conteo cíclico de almacén](projects/cycle-count/) | Conteo físico, diferencias auditables, revisión y cierre | Python 3.12 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Bandeja de atención y derivación](projects/support-inbox/) | FAQ aprobada, asignación y atención manual simulada | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 
 ## Capturas de las aplicaciones
 
-Capturas reales de la ejecución local con datos ficticios. Las cuatro interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
+Capturas reales de la ejecución local con datos ficticios. Las seis interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
 
 - [Control de inventario — ver captura](projects/inventory-flow/capturas/pantalla.jpg)
 - [Agenda de reservas — ver captura](projects/booking-desk/capturas/pantalla.jpg)
 - [Conciliación de pagos — ver captura](projects/payment-reconcile/capturas/pantalla.jpg)
 - [Gestión comercial (CRM) — ver captura](projects/sales-pipeline/capturas/pantalla.jpg)
+- [Conteo cíclico de almacén — ver captura](projects/cycle-count/capturas/pantalla.jpg)
+- [Bandeja de atención y derivación — ver captura](projects/support-inbox/capturas/pantalla.jpg)
 
 ## Alcance
 
