@@ -65,3 +65,10 @@ Pruebas automáticas de creación, movimiento, actividades, filtros literales, p
 ## Limitaciones
 
 Prototipo local de una sola cuenta. No tiene autenticación, autorización, gestión de usuarios, edición de prospectos ni eliminación, envíos de correo, integraciones, pagos o diagramas avanzados. No está preparado para producción: antes de publicar requiere controles de acceso, protección de datos, CSRF y límites de abuso acordes al despliegue, HTTPS, copias de seguridad, observabilidad y pruebas adicionales. No se conecta con clientes ni servicios externos.
+
+
+## Captura y prueba funcional
+
+![Gestión comercial (CRM) — captura de la ejecución local](capturas/pantalla.jpg)
+
+Verificación en Chromium: Registro de prospecto ficticio, cambio de etapa, actividad y filtro de búsqueda. También se comprobó el ancho de página a 375 px sin desbordamiento horizontal del documento. No equivale a pruebas en un dispositivo físico. Captura con datos ficticios; demo construida con asistencia de IA.

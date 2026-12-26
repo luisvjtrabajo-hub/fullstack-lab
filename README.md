@@ -8,10 +8,19 @@ Las aplicaciones se incorporarán al directorio `projects/`. Cada una tendrá su
 
 | Proyecto | Caso de negocio | Stack | Estado |
 | --- | --- | --- | --- |
-| [InventoryFlow](projects/inventory-flow/) | Control de stock, movimientos auditables y alertas | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
-| [Booking Desk](projects/booking-desk/) | Agenda de reservas con prevención de conflictos | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
-| [Payment Reconcile](projects/payment-reconcile/) | Conciliación de transacciones CSV y revisión auditable de diferencias | Python 3.12 · SQLite · HTML/CSS/JS | Demo funcional, 4 pruebas |
-| [Sales Pipeline](projects/sales-pipeline/) | CRM de prospectos, etapas e historial comercial | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Control de inventario](projects/inventory-flow/) | Control de stock, movimientos auditables y alertas | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Agenda de reservas](projects/booking-desk/) | Agenda de reservas con prevención de conflictos | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Conciliación de pagos](projects/payment-reconcile/) | Conciliación de transacciones CSV y revisión auditable de diferencias | Python 3.12 · SQLite · HTML/CSS/JS | Demo funcional, 4 pruebas |
+| [Gestión comercial (CRM)](projects/sales-pipeline/) | CRM de prospectos, etapas e historial comercial | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+
+## Capturas de las aplicaciones
+
+Capturas reales de la ejecución local con datos ficticios. Las cuatro interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
+
+- [Control de inventario — ver captura](projects/inventory-flow/capturas/pantalla.jpg)
+- [Agenda de reservas — ver captura](projects/booking-desk/capturas/pantalla.jpg)
+- [Conciliación de pagos — ver captura](projects/payment-reconcile/capturas/pantalla.jpg)
+- [Gestión comercial (CRM) — ver captura](projects/sales-pipeline/capturas/pantalla.jpg)
 
 ## Alcance
 

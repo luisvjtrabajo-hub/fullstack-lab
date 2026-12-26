@@ -42,3 +42,10 @@ node --check frontend/app.js
 ## Limitaciones de la demo
 
 No es un sistema financiero en producción. Modelo de una referencia por origen; sin liquidaciones agrupadas, comisiones, monedas múltiples, autenticación/roles, reversión de resolución, gestión de versiones de registro, identidad del operador, exportación, paginación ni escalado distribuido. La resolución manual representa revisión documentada, no implica un movimiento de dinero ni una orden bancaria. Se ejecuta solo en loopback; antes de producción deben diseñarse controles de seguridad, trazabilidad, autorización, validaciones contables y copias de seguridad.
+
+
+## Captura y prueba funcional
+
+![Conciliación de pagos — captura de la ejecución local](capturas/pantalla.jpg)
+
+Verificación en Chromium: Revisión de la diferencia de PAGO-1043 (S/ 4,00), resolución manual y persistencia del historial tras recargar. También se comprobó el ancho de página a 375 px sin desbordamiento horizontal del documento. No equivale a pruebas en un dispositivo físico. Captura con datos ficticios; demo construida con asistencia de IA.

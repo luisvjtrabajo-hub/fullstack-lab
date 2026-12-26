@@ -46,3 +46,10 @@ Los tipos de movimiento son `entry` y `exit`. Las cantidades son números entero
 ## Limitaciones
 
 Demo de uso local, no lista para producción: no incluye autenticación, roles, concurrencia distribuida, edición de catálogo, auditoría de identidad, múltiples almacenes, copias de seguridad ni paginación del historial. No usa información de empresas ni de clientes reales. Antes de desplegarla públicamente, se deben implementar controles de acceso, seguridad operativa y pruebas de mayor escala.
+
+
+## Captura y prueba funcional
+
+![Control de inventario — captura de la ejecución local](capturas/pantalla.jpg)
+
+Verificación en Chromium: Filtro de stock crítico, creación de un producto ficticio y registro de entrada de stock desde la interfaz. También se comprobó el ancho de página a 375 px sin desbordamiento horizontal del documento. No equivale a pruebas en un dispositivo físico. Captura con datos ficticios; demo construida con asistencia de IA.

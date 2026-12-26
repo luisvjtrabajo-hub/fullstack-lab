@@ -61,3 +61,10 @@ Pruebas automatizadas: exclusión de doble reserva incluso entre servicios, disp
 ## Limitaciones
 
 Demo de un solo recurso (una agenda para todos los servicios, duración fija de 30 minutos). Horarios ficticios, zona de Lima UTC-5, sin festivos, feriados ni reglas de disponibilidad avanzada. El panel no requiere autenticación: no la despliegues como aplicación de producción sin roles, autorización, autenticación, protección de datos, auditoría, HTTPS y controles de abuso apropiados. No hay pagos, comunicaciones ni integraciones externas. Evita registrar información personal; usa nombres inventados.
+
+
+## Captura y prueba funcional
+
+![Agenda de reservas — captura de la ejecución local](capturas/pantalla.jpg)
+
+Verificación en Chromium: Selección de servicio y horario, reserva ficticia y cancelación confirmada; se comprobó el estado cancelado. También se comprobó el ancho de página a 375 px sin desbordamiento horizontal del documento. No equivale a pruebas en un dispositivo físico. Captura con datos ficticios; demo construida con asistencia de IA.
