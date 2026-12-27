@@ -14,10 +14,12 @@ Las aplicaciones se incorporarán al directorio `projects/`. Cada una tendrá su
 | [Gestión comercial (CRM)](projects/sales-pipeline/) | CRM de prospectos, etapas e historial comercial | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 | [Conteo cíclico de almacén](projects/cycle-count/) | Conteo físico, diferencias auditables, revisión y cierre | Python 3.12 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 | [Bandeja de atención y derivación](projects/support-inbox/) | FAQ aprobada, asignación y atención manual simulada | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Control de reenvíos de recepción](projects/receipt-replay/) | Recepción y aplicación de versiones, idempotencia y bitácora | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Cotizador de servicios](projects/service-quote/) | Cálculo en céntimos, emisión, revisiones y copias de propuestas | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 
 ## Capturas de las aplicaciones
 
-Capturas reales de la ejecución local con datos ficticios. Las seis interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
+Capturas reales de la ejecución local con datos ficticios. Las ocho interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
 
 - [Control de inventario — ver captura](projects/inventory-flow/capturas/pantalla.jpg)
 - [Agenda de reservas — ver captura](projects/booking-desk/capturas/pantalla.jpg)
@@ -25,6 +27,8 @@ Capturas reales de la ejecución local con datos ficticios. Las seis interfaces 
 - [Gestión comercial (CRM) — ver captura](projects/sales-pipeline/capturas/pantalla.jpg)
 - [Conteo cíclico de almacén — ver captura](projects/cycle-count/capturas/pantalla.jpg)
 - [Bandeja de atención y derivación — ver captura](projects/support-inbox/capturas/pantalla.jpg)
+- [Control de reenvíos de recepción — ver captura](projects/receipt-replay/capturas/pantalla.jpg)
+- [Cotizador de servicios — ver captura](projects/service-quote/capturas/pantalla.jpg)
 
 ## Alcance
 
