@@ -16,10 +16,12 @@ Las aplicaciones se incorporarán al directorio `projects/`. Cada una tendrá su
 | [Bandeja de atención y derivación](projects/support-inbox/) | FAQ aprobada, asignación y atención manual simulada | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 | [Control de reenvíos de recepción](projects/receipt-replay/) | Recepción y aplicación de versiones, idempotencia y bitácora | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 | [Cotizador de servicios](projects/service-quote/) | Cálculo en céntimos, emisión, revisiones y copias de propuestas | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Compra Clara · Solicitudes de compra](projects/purchase-approvals/) | Solicitudes, aprobaciones por rol simulado y bitácora | ASP.NET Core 10 · JSON persistente · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Mercado Nativo · Catálogo y pedidos](projects/store-orders/) | Catálogo con variantes, carrito, reserva y cancelación de pedidos | React · TypeScript · Vite · Node.js 24 · SQLite | Demo funcional, 3 pruebas |
 
 ## Capturas de las aplicaciones
 
-Capturas reales de la ejecución local con datos ficticios. Las ocho interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
+Capturas reales de la ejecución local con datos ficticios. Las diez interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
 
 - [Control de inventario — ver captura](projects/inventory-flow/capturas/pantalla.jpg)
 - [Agenda de reservas — ver captura](projects/booking-desk/capturas/pantalla.jpg)
@@ -29,6 +31,8 @@ Capturas reales de la ejecución local con datos ficticios. Las ocho interfaces 
 - [Bandeja de atención y derivación — ver captura](projects/support-inbox/capturas/pantalla.jpg)
 - [Control de reenvíos de recepción — ver captura](projects/receipt-replay/capturas/pantalla.jpg)
 - [Cotizador de servicios — ver captura](projects/service-quote/capturas/pantalla.jpg)
+- [Compra Clara — ver captura](projects/purchase-approvals/capturas/pantalla.jpg)
+- [Mercado Nativo — ver captura](projects/store-orders/capturas/pantalla.jpg)
 
 ## Alcance
 
