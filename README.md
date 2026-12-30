@@ -20,10 +20,12 @@ Las aplicaciones se incorporarán al directorio `projects/`. Cada una tendrá su
 | [Mercado Nativo · Catálogo y pedidos](projects/store-orders/) | Catálogo con variantes, carrito, reserva y cancelación de pedidos | React · TypeScript · Vite · Node.js 24 · SQLite | Demo funcional, 3 pruebas |
 | [Stock Cerca · Disponibilidad por sucursal](projects/branch-availability/) | Consulta por variante y sucursal, vigencia y bitácora | React · TypeScript · Vite · Node.js 24 · SQLite | Demo funcional, 3 pruebas |
 | [Pulso · Monitor de webhooks](projects/webhook-monitor/) | Validación HMAC, idempotencia, errores y reintentos simulados | ASP.NET Core 10 · JSON persistente · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Conteo sin señal](projects/offline-count/) | Captura offline, cola local, sincronización idempotente y conflictos de versión | Python 3.12 · SQLite · PWA/IndexedDB | Demo funcional, 3 pruebas |
+| [Ruta Lista · Planificación de despachos](projects/dispatch-planner/) | Asignación de pedidos, capacidades y estados de viaje | React · TypeScript · Vite · Node.js 24 · SQLite | Demo funcional, 3 pruebas |
 
 ## Capturas de las aplicaciones
 
-Capturas reales de la ejecución local con datos ficticios. Las doce interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
+Capturas reales de la ejecución local con datos ficticios. Las catorce interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
 
 - [Control de inventario — ver captura](projects/inventory-flow/capturas/pantalla.jpg)
 - [Agenda de reservas — ver captura](projects/booking-desk/capturas/pantalla.jpg)
@@ -37,6 +39,8 @@ Capturas reales de la ejecución local con datos ficticios. Las doce interfaces 
 - [Mercado Nativo — ver captura](projects/store-orders/capturas/pantalla.jpg)
 - [Stock Cerca — ver captura](projects/branch-availability/capturas/pantalla.jpg)
 - [Pulso — ver captura](projects/webhook-monitor/capturas/pantalla.jpg)
+- [Conteo sin señal — ver captura](projects/offline-count/capturas/pantalla.jpg)
+- [Ruta Lista — ver captura](projects/dispatch-planner/capturas/pantalla.jpg)
 
 ## Alcance
 
