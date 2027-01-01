@@ -24,10 +24,12 @@ Las aplicaciones se incorporarán al directorio `projects/`. Cada una tendrá su
 | [Ruta Lista · Planificación de despachos](projects/dispatch-planner/) | Asignación de pedidos, capacidades y estados de viaje | React · TypeScript · Vite · Node.js 24 · SQLite | Demo funcional, 3 pruebas |
 | [Editorial Clara · Gestor de contenidos](projects/content-studio/) | Borradores, publicación explícita, revisiones y vista de lectura | React · TypeScript · Vite · Node.js 24 · SQLite | Demo funcional, 3 pruebas |
 | [Datos Limpios · Validador CSV](projects/data-quality/) | Validación por línea, duplicados, historial y exportación de reporte | Python 3.12 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Taller Ordenado · Órdenes de servicio](projects/service-orders/) | Registro, asignación, resolución, reapertura y bitácora | Node.js 24 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
+| [Presupuesto Claro · Control presupuestario](projects/budget-control/) | Límites por categoría, gastos y anulación auditable | Python 3.12 · SQLite · HTML/CSS/JS | Demo funcional, 3 pruebas |
 
 ## Capturas de las aplicaciones
 
-Capturas reales de la ejecución local con datos ficticios. Las dieciséis interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
+Capturas reales de la ejecución local con datos ficticios. Las dieciocho interfaces se probaron en Chromium, con sus flujos principales conectados al backend y una comprobación de ancho de 375 px. No se trata de sistemas desplegados ni de proyectos de clientes.
 
 - [Control de inventario — ver captura](projects/inventory-flow/capturas/pantalla.jpg)
 - [Agenda de reservas — ver captura](projects/booking-desk/capturas/pantalla.jpg)
@@ -45,6 +47,8 @@ Capturas reales de la ejecución local con datos ficticios. Las dieciséis inter
 - [Ruta Lista — ver captura](projects/dispatch-planner/capturas/pantalla.jpg)
 - [Editorial Clara — ver captura](projects/content-studio/capturas/pantalla.jpg)
 - [Datos Limpios — ver captura](projects/data-quality/capturas/pantalla.jpg)
+- [Taller Ordenado — ver captura](projects/service-orders/capturas/pantalla.jpg)
+- [Presupuesto Claro — ver captura](projects/budget-control/capturas/pantalla.jpg)
 
 ## Alcance
 
